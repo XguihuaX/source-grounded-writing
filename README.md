@@ -4,9 +4,13 @@
 
 适用于报告、项目申报、案例说明、验收和测评举证。模板、参考例子、事实和生成稿分别管理；没有参考例子也可以使用。
 
+## 安装到 Codex
+
+下载 [Codex v1.3.1 安装包](https://github.com/XguihuaX/source-grounded-writing/releases/download/v1.3.1/source-grounded-writing_Codex_v1.3.1.zip)。解压后将 `source-grounded-writing` 目录放到 `~/.codex/skills/`，在 Codex 中用 `$source-grounded-writing` 调用。
+
 ## 安装到 WorkBuddy
 
-下载 [WorkBuddy 导入包 v1.1.0](https://github.com/XguihuaX/source-grounded-writing/releases/download/v1.1.0/source-grounded-writing-workbuddy-v1.1.0.zip)，无需解压，也无需另外安装 Humanizer：
+以下是此前发布的 v1.1.0 导入包。下载 [WorkBuddy 导入包 v1.1.0](https://github.com/XguihuaX/source-grounded-writing/releases/download/v1.1.0/source-grounded-writing-workbuddy-v1.1.0.zip)，无需解压，也无需另外安装 Humanizer：
 
 1. 打开 **专家·技能·连接器 → 技能 → 添加技能 → 上传技能**。
 2. 选择上述 ZIP，按客户端提示完成安装，在“已安装”中启用。
@@ -44,8 +48,8 @@
 
 ## 两个工作模式
 
-- **资料准备**：接收分类 → 人工确定脱敏范围 → 复用或补充解读 → 项目汇总 → 用户审核保存。
-- **编写审核**：读取要求与可选例子 → 匹配证据 → 框架确认 → 完整编写 → 二次审核 → 自然化交付。
+- **资料准备**：接收材料 → 按需复用或补充解读 → 交付文字或图文汇总。
+- **编写审核**：读取要求与可选例子 → 匹配证据 → 简要计划 → 编写 → 审核与润色。
 
 已有资料库直接复用；不因为开始新文稿就重新转录全部视频。新材料只处理变化部分。生成文稿不自动成为事实来源。
 
@@ -67,7 +71,7 @@ python "<技能目录>/scripts/init_library.py" --root "<资料库目录>" --pro
 
 ## 其他宿主与源码
 
-`skills/source-grounded-writing/` 是标准 SKILL.md 目录。将该目录安装到目标宿主支持的技能位置即可；使用前按该宿主的安装说明操作。WorkBuddy 版本与标准版使用相同正文和资源，仅调整元数据。
+`skills/source-grounded-writing/` 是标准 SKILL.md 目录。将该目录安装到目标宿主支持的技能位置即可；使用前按该宿主的安装说明操作。构建工具可从同一份源码生成标准包和 WorkBuddy 格式的包。
 
 本仓库只含通用规则、模板和初始化代码，不含用户项目资料、私人路径或真实客户案例。用户资料保存在自己的工作目录，不保存到技能安装目录。
 

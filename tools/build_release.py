@@ -8,10 +8,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = 'source-grounded-writing'
-VERSION = '1.1.0'
+VERSION = '1.3.1'
 SKILL = ROOT / 'skills' / NAME
 FILES = [
-    'SKILL.md',
+    'SKILL.md', 'agents/openai.yaml',
+    'references/intake.md', 'references/plan-example.md',
+    'templates/writing-plan.md',
     'references/material-library.md', 'references/redaction.md',
     'references/writing-review.md', 'references/natural-writing.md',
     'templates/project-overview.md', 'templates/material-index.json',

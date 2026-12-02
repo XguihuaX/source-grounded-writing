@@ -1,0 +1,4 @@
+interface:
+  display_name: "材料驱动的文档编写与审核"
+  short_description: "接收现有材料并按需汇总，以简要计划组织写作，核对事实并自然润色交付"
+  default_prompt: "使用 $source-grounded-writing，根据我的目标和现有材料按需汇总，先形成简要编写计划，再按已有授权完成正文、审核、自然润色和交付。"
